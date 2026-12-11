@@ -1,0 +1,11 @@
+{
+  "demo": true,
+  "fields": [
+    { "key": "sampleRate", "label": "采样率", "type": "number", "unit": "GS/s", "filter": true }
+  ],
+  "bitstreams": [
+    { "file": "zelda_1gsps.bit", "parameters": { "sampleRate": 1 } },
+    { "file": "zelda_2gsps.bit", "parameters": { "sampleRate": 2 } },
+    { "file": "zelda_4gsps.bit", "parameters": { "sampleRate": 4 } }
+  ]
+}
